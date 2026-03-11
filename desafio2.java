@@ -2,32 +2,34 @@ package aulacondicional;
 
 import java.util.Scanner;
 
-public class desafio2 {
+public class Desafio2 {
+
 	public static void main(String[] args) {
-
+ {
 //DIA DA SEMANA		
-		  Scanner scanner = new Scanner(System.in);
-	        int dia;
+			  Scanner scanner = new Scanner(System.in);
+		      int dia;
 
-	        System.out.print("Digite o número do dia da semana (1-7) ");
-	        dia = scanner.nextInt();
+		      System.out.print("Digite o número do dia da semana (1-7) ");
+		      dia = scanner.nextInt();
 
-	        if (dia == 1) {
-	            System.out.println("Domingo");
-	        } else if (dia == 2) {
-	            System.out.println("Segunda-feira");
-	        } else if (dia == 3) {
-	            System.out.println("Terça-feira");
-	        } else if (dia == 4) {
-	            System.out.println("Quarta-feira");
-	        } else if (dia == 5) {
-	            System.out.println("Quinta-feira");
-	        } else if (dia == 6) {
-	            System.out.println("Sexta-feira");
-	        } else if (dia == 7) {
-	            System.out.println("Sábado");
-	        } else {
-	            System.out.println("Dia Inválido");
-	        }
-	    }	
+		      if (dia == 1) {
+		          System.out.println("Domingo");
+		      } else if (dia == 2) {
+		          System.out.println("Segunda-feira");
+		      } else if (dia == 3) {
+		          System.out.println("Terça-feira");
+		      } else if (dia == 4) {
+		          System.out.println("Quarta-feira");
+		      } else if (dia == 5) {
+		          System.out.println("Quinta-feira");
+		      } else if (dia == 6) {
+		          System.out.println("Sexta-feira");
+		      } else if (dia == 7) {
+		          System.out.println("Sábado");
+		      } else {
+		          System.out.println("Dia Inválido");
+		      }
+		  }	
+		}
 	}
